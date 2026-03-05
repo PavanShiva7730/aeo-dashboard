@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AEO Analytics Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>AEO Traffic Dashboard</h1>
+
+<div class="filters">
+
+<button onclick="loadData(3)">Last 3 Days</button>
+<button onclick="loadData(7)">Last 7 Days</button>
+<button onclick="loadData(30)">Last 30 Days</button>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total AI Traffic</h3>
+<p id="totalTraffic">0</p>
+</div>
+
+<div class="card">
+<h3>Top AI Source</h3>
+<p id="topSource">-</p>
+</div>
+
+</div>
+
+<div class="chart-container">
+
+<canvas id="trafficChart"></canvas>
+
+</div>
+
+<h2>Top AI Landing Pages</h2>
+
+<table id="landingTable">
+
+<thead>
+<tr>
+<th>Landing Page</th>
+<th>Sessions</th>
+</tr>
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+<script src="config.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
